@@ -1,0 +1,1 @@
+this is  mini-blog-application create with framwork laravel 5.4
